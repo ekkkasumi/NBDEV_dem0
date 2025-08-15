@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "NBDEV_dem0"
+  site-url: "https://ekkkasumi.github.io/NBDEV_dem0"
+  description: "making a demo repository for nbdev"
+  repo-branch: main
+  repo-url: "https://github.com/ekkkasumi/NBDEV_dem0"
